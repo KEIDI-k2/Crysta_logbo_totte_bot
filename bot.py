@@ -5,8 +5,8 @@ from datetime import datetime, date, timedelta, timezone
 from mastodon import Mastodon
 
 # ========= 設定 =========
-START_DATE = date(2025, 12, 16)
-END_DATE   = date(2026, 1, 26)
+START_DATE = date(2026, 12, 15)
+END_DATE   = date(2027, 1, 25)
 
 # ========= JST =========
 JST = timezone(timedelta(hours=9))
