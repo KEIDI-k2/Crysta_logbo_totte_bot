@@ -2,9 +2,9 @@ name: Crysta_logbo_totte_bot
 
 on:
   workflow_dispatch:
-  schedule:
+  #schedule:
     # 日本時間のAM10時に投稿（UTC 1:00）
-    - cron: "* * * * *"  # 保険・テスト用
+    #- cron: "* * * * *"  # 保険・テスト用
 
 jobs:
   post_status:
