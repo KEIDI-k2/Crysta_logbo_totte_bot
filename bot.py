@@ -23,13 +23,16 @@ if not (START_DATE <= today <= END_DATE):
     sys.exit(0)
 
 # ========= 時間帯判定 =========
-if hour == 10 and 0 <= minute <= 16: # 10:00〜10:15
-    slot = "morning"
-elif hour == 20 and 0 <= minute <= 16: # 20:00〜20:15
-    slot = "evening"
-else:
-    print("投稿時間帯外")
-    sys.exit(0)
+# ========= 時間帯判定 =========
+slot = "test"
+print("手動テストモード")
+#if hour == 10 and 0 <= minute <= 16: # 10:00〜10:15
+#    slot = "morning"
+#elif hour == 20 and 0 <= minute <= 16: # 20:00〜20:15
+#    slot = "evening"
+#else:
+#    print("投稿時間帯外")
+#    sys.exit(0)
 
 # ========= 環境変数 =========
 ACCESS_TOKEN = os.getenv("MASTODON_ACCESS_TOKEN")
